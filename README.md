@@ -2,11 +2,15 @@
 
 **AI Systems Engineer · Agent Infrastructure · LLM Inference & Evaluation**
 
-I build and evaluate the systems around language models: agent runtimes, tool execution, orchestration, model serving, and developer infrastructure. My interests center on reliable execution, measurable behavior, and well-defined authority boundaries.
+I build the machinery around AI agents: runtimes, tool execution, orchestration, model serving, and infrastructure that can tell you what actually happened.
+
+I'm drawn to the unglamorous questions: What was the agent allowed to do? What did it actually do? What happens when it fails halfway through? A demo is fun; a reproducible failure and a verified fix are considerably more interesting.
+
+I love building things, pulling them apart, and finding out why they behave the way they do. If there's a story I want my work to tell, it's how much I loved doing it — not how many buzzwords I managed to fit into a README.
 
 Currently based in Chicago, relocating to India in January 2027. Open to full-time AI systems, infrastructure, and engineering roles from **February 1, 2027** (Chennai, Bengaluru, or India-eligible remote).
 
-[LinkedIn](https://www.linkedin.com/in/aswin-ram-k) · [Hugging Face](https://huggingface.co/Zer0-Null) · [Research / ORCID](https://orcid.org/0009-0009-9505-3546)
+[LinkedIn](https://www.linkedin.com/in/aswin-ram-km/) · [Hugging Face](https://huggingface.co/Zer0-Null) · [Research / ORCID](https://orcid.org/0009-0009-9505-3546)
 
 ## Selected public work
 
@@ -33,7 +37,7 @@ Currently based in Chicago, relocating to India in January 2027. Open to full-ti
 
 My independent agent infrastructure work includes experimental control-plane and runtime projects that are not public repositories. Public case studies and releases will be linked here when available.
 
-I value reproducible measurements, clear limitations, and engineering evidence over unsupported performance claims.
+I prefer reproducible measurements and honest limitations to impressive claims. If a result doesn't hold up, I'd rather know than pretend otherwise.
 
 ## Education
 
