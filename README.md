@@ -1,37 +1,41 @@
 # Aswin Ram Kalugasala Moorthy
 
-**Agent-infrastructure engineer — harnesses, sandboxes, and control planes for LLM systems.**
+**AI Systems Engineer · Agent Infrastructure · LLM Inference & Evaluation**
 
-Chicago, IL · M.A.S. ECE, Illinois Institute of Technology (Fall 2027 expected) · B.Tech ECE, NIT Karnataka
+I build and evaluate the systems around language models: agent runtimes, tool execution, orchestration, model serving, and developer infrastructure. My interests center on reliable execution, measurable behavior, and well-defined authority boundaries.
 
-I work on the layer underneath model behaviour: agent orchestration, sandboxed execution and
-control planes for LLM systems. Where I can, I measure the claim instead of asserting it.
+Currently based in Chicago, relocating to India in January 2027. Open to full-time AI systems, infrastructure, and engineering roles from **February 1, 2027** (Chennai, Bengaluru, or India-eligible remote).
 
-## Featured
+[LinkedIn](https://www.linkedin.com/in/aswin-ram-k) · [Hugging Face](https://huggingface.co/Zer0-Null) · [Research / ORCID](https://orcid.org/0009-0009-9505-3546)
 
-| Project | What it is |
+## Selected public work
+
+| Work | Focus |
 |---|---|
-| **[Consonance](https://github.com/Aswin-Ram-K/Consonance)** *(private)* | Agent-runtime kernel. In active development; components will be released individually. |
-| **[meta-agent](https://github.com/Aswin-Ram-K/meta-agent)** | Review-first, self-hosted control plane for designing, observing and reviewing multi-agent workflows. FastAPI + PostgreSQL + Temporal + React. |
+| [Reflex 4B — Qwen3.5 LoRA adapter](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32) | Experimental adaptation for structured agent decisions, with an evaluation documented in the model card. |
+| [Herder agent orchestration](https://github.com/Aswin-Ram-K/herder-agent-orchestration) | Multi-agent coordination and operator-visible handoffs in terminal workspaces. |
+| [Research publications](https://orcid.org/0009-0009-9505-3546) | Independent experimental work in LLM systems and evaluation; preprints are not peer reviewed. |
 
-More: [Valhalla](https://github.com/Aswin-Ram-K/Valhalla) (local-first agent platform) ·
-[Alfred](https://github.com/Aswin-Ram-K/alfred) (autonomous coursework assistant with a one-approval
-gate) · [WEBSEER](https://github.com/Aswin-Ram-K/WEBSEER) (meta-search design study, Rust) ·
-[ticket-fleet](https://github.com/Aswin-Ram-K/ticket-fleet) (the issue tracker as the fleet's work
-queue and control plane).
+### Open-source contributions
 
-## How I work
+- [billion-context #5696](https://github.com/ranxianglei/billion-context/pull/5696) — merged fix for model-scoped gateway rate-limit handling; PR documents 60 focused hermetic tests and the remaining unverified live integration test.
+- [worldmonitor #8549](https://github.com/koala73/worldmonitor/pull/8549) — merged browser-crash reporting and test observability improvements; PR documents validation and explicitly limits the claim to reporting, not fixing the underlying crash.
 
-I would rather ship a number I ran than a claim I believe. Several of the most useful things I have
-learned came from an experiment falsifying a result I liked — including a token-saving win that its
-own pre-registered control voided. Where a suite passes and the real corpus disagrees, I trust the
-corpus and go find out which one was lying.
+## Current engineering interests
 
-- TypeScript / Python / Rust · bubblewrap, capability-based security, Merkle-DAG state
-- Node ≥24, FastAPI, PostgreSQL, Temporal, SQLite, Docker, Linux
-- Pre-registered experiments · append-only ledgers · falsifiers written before the code runs
+- Agent runtimes, orchestration and durable workflow recovery
+- Typed state, permission boundaries and auditable execution
+- Local and cloud LLM inference, model routing and evaluation
+- Developer infrastructure, reliable testing and observability
 
-## Contact
+**Languages:** Rust · TypeScript · Python  
+**Tools and systems:** Linux · Docker · FastAPI · PostgreSQL · SQLite · GitHub Actions
 
-kaswinram.1603@gmail.com · Open to summer 2027 internship and new-graduate roles in agent
-infrastructure and forward-deployed engineering.
+My independent agent infrastructure work includes experimental control-plane and runtime projects that are not public repositories. Public case studies and releases will be linked here when available.
+
+I value reproducible measurements, clear limitations, and engineering evidence over unsupported performance claims.
+
+## Education
+
+B.Tech., Electronics and Communication Engineering — National Institute of Technology Karnataka.  
+Graduate coursework in Electrical and Computer Engineering — Illinois Institute of Technology (degree not completed).
