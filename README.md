@@ -2,11 +2,9 @@
 
 **AI Systems Engineer · Agent Infrastructure · LLM Inference & Evaluation**
 
-I build the machinery around AI agents: runtimes, tool execution, orchestration, model serving, and infrastructure that can tell you what actually happened.
+I build agent runtimes and inference gateways in Rust, TypeScript and Python. I focus on what happens when a tool fails, a worker restarts or a model returns a plausible decision that it has no permission to execute.
 
-I'm drawn to the unglamorous questions: What was the agent allowed to do? What did it actually do? What happens when it fails halfway through? A demo is fun; a reproducible failure and a verified fix are considerably more interesting.
-
-I love building things, pulling them apart, and finding out why they behave the way they do. If there's a story I want my work to tell, it's how much I loved doing it — not how many buzzwords I managed to fit into a README.
+**Start here** · [Run a seven-test review example](https://github.com/Aswin-Ram-K/alchemarch-proofbook) · [Inspect a merged gateway fix](https://github.com/ranxianglei/billion-context/pull/5696) · [Compare 64 paired model decisions](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32)
 
 Currently based in Chicago, relocating to India in January 2027. Open to full-time AI systems, infrastructure, and engineering roles from **February 1, 2027** (Chennai, Bengaluru, or India-eligible remote).
 
@@ -40,11 +38,4 @@ Reflex is an experiment in trade-offs, not a victory lap: in one paired evaluati
 **Languages:** Rust · TypeScript · Python  
 **Tools and systems:** Linux · Docker · FastAPI · PostgreSQL · SQLite · GitHub Actions
 
-My independent agent infrastructure work includes experimental control-plane and runtime projects that are not public repositories. Public case studies and releases will be linked here when available.
-
-I prefer reproducible measurements and honest limitations to impressive claims. If a result doesn't hold up, I'd rather know than pretend otherwise.
-
-## Education
-
-B.Tech., Electronics and Communication Engineering — National Institute of Technology Karnataka.  
-Graduate coursework in Electrical and Computer Engineering — Illinois Institute of Technology (degree not completed).
+[Alchemarch engineering notes](https://github.com/Aswin-Ram-K/alchemarch-proofbook/blob/main/RECORD.md) document a private project through scoped case studies. The runnable examples use fictional data. I welcome technical walkthroughs for engineering teams and prospective funding partners.
