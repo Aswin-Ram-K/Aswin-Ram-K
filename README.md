@@ -1,41 +1,38 @@
 # Aswin Ram Kalugasala Moorthy
 
-**AI Systems Engineer · Agent Infrastructure · LLM Inference & Evaluation**
+**AI systems engineer · Agent infrastructure, inference and evaluation**
 
-I build agent runtimes and inference gateways in Rust, TypeScript and Python. I focus on what happens when a tool fails, a worker restarts or a model returns a plausible decision that it has no permission to execute.
+I build systems that keep track of what an AI agent did, recover interrupted work and test whether a model change actually helped. I work primarily in Rust, TypeScript and Python.
 
-**Start here** · [Run a seven-test review example](https://github.com/Aswin-Ram-K/alchemarch-proofbook) · [Inspect a merged gateway fix](https://github.com/ranxianglei/billion-context/pull/5696) · [Compare 64 paired model decisions](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32)
+Available **1 February 2027** for Chennai, Bengaluru and India-remote roles. Currently in Chicago and relocating to India in January.
 
-Currently based in Chicago, relocating to India in January 2027. Open to full-time AI systems, infrastructure, and engineering roles from **February 1, 2027** (Chennai, Bengaluru, or India-eligible remote).
+[LinkedIn](https://www.linkedin.com/in/aswin-ram-km/) · [Hugging Face](https://huggingface.co/Zer0-Null) · [ORCID](https://orcid.org/0009-0009-9505-3546) · [Alchemarch proofbook](https://github.com/Aswin-Ram-K/alchemarch-proofbook)
 
-[LinkedIn](https://www.linkedin.com/in/aswin-ram-km/) · [Hugging Face](https://huggingface.co/Zer0-Null) · [Research / ORCID](https://orcid.org/0009-0009-9505-3546)
+## Two engineering decisions in 48 seconds
 
-## Selected public work
-
-| Work | Focus |
+| Can a passing check go stale? | Did a faster model make better decisions? |
 |---|---|
-| [Reflex 4B — Qwen3.5 LoRA adapter](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32) | Experimental structured-decision adaptation. The paired 64-case evaluation documents both improvements and major regressions; no aggregate accuracy improvement is claimed. |
-| [Herder agent orchestration](https://github.com/Aswin-Ram-K/herder-agent-orchestration) | Multi-agent coordination and operator-visible handoffs in terminal workspaces. |
-| [yt-extract](https://github.com/Aswin-Ram-K/yt-extract) | Deterministic multimodal preprocessing: scene selection, audio features and optional OCR; no LLM inference required by the extraction pipeline. |
-| [Research publications](https://orcid.org/0009-0009-9505-3546) | Independent experimental work in LLM systems and evaluation; preprints are not peer reviewed. |
+| [![Watch a 24-second demonstration of revision checks](https://raw.githubusercontent.com/Aswin-Ram-K/alchemarch-proofbook/main/media/review.png)](https://github.com/Aswin-Ram-K/alchemarch-proofbook/blob/main/media/review.mp4) | [![Watch a 24-second comparison of base and adapter performance](media/reflex.png)](https://github.com/Aswin-Ram-K/Aswin-Ram-K/blob/main/media/reflex.mp4) |
+| Change a request after verification and watch an earlier approval become unusable. [Run the public Python example](https://github.com/Aswin-Ram-K/alchemarch-proofbook#revision-bound-review). | On 64 paired cases, median latency fell from 2,983 to 1,144 ms. Accepted decisions fell from 42 to 37. [Inspect the model card](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32). |
 
-### A result worth discussing
+The Alchemarch example uses fictional data. The private implementation stays private. The Reflex comparison covers one run, with no statistically established overall difference. Stateful recovery dropped from 8/8 to 0/8, so I would retest it before considering deployment.
 
-Reflex is an experiment in trade-offs, not a victory lap: in one paired evaluation, the adapter yielded 37/64 accepted decisions versus 42/64 for the base model, with no statistically established aggregate difference. Median decision latency was 1,144 ms versus 2,983 ms under those test conditions. The adapter improved abstention and refusal slices but regressed on recovery and unseen-tool cases. The training checkpoint revision is not established. See the [model card](https://huggingface.co/Zer0-Null/qwen3.5-4b-reflex-lora-r32) for the actual evidence and limitations.
+## Merged upstream changes
 
-### Open-source contributions
+| Failure mode | My change |
+|---|---|
+| A rate limit on one model could block other models. | [billion-context #5696](https://github.com/ranxianglei/billion-context/pull/5696) scopes the hold to the affected model while preserving account-wide limits. The PR records 60 focused tests and a live integration check that remained unverified. |
+| Browser crashes could disappear inside a passing test run. | [worldmonitor #8549](https://github.com/koala73/worldmonitor/pull/8549) counts crashes across the run. The PR documents 32 unit tests for the reporter. |
+| A Playwright error could occur outside any individual test. | [CTRF reporter #100](https://github.com/ctrf-io/playwright-ctrf-json-reporter/pull/100) captures run-level errors in the JSON report. |
 
-- [billion-context #5696](https://github.com/ranxianglei/billion-context/pull/5696) — merged fix for model-scoped gateway rate-limit handling; PR documents 60 focused hermetic tests and the remaining unverified live integration test.
-- [worldmonitor #8549](https://github.com/koala73/worldmonitor/pull/8549) — merged browser-crash reporting and test observability improvements; PR documents 32 reporter unit tests and live configuration checks; the change reports crashes rather than claiming to fix their underlying cause.
+## Research you can check
 
-## Current engineering interests
+These are independent preprints. Each has an accompanying public record with data and verification tools.
 
-- Agent runtimes, orchestration and durable workflow recovery
-- Typed state, permission boundaries and auditable execution
-- Local and cloud LLM inference, model routing and evaluation
-- Developer infrastructure, reliable testing and observability
+| Question | Paper | Materials |
+|---|---|---|
+| Does replaying a record reproduce a model decision? | [Replay study](https://doi.org/10.20944/preprints202610.2119.v1) | [Zenodo](https://doi.org/10.5281/zenodo.23483304) |
+| What happens when file-read decisions are batched? | [Batching study](https://doi.org/10.20944/preprints202610.1993.v1) | [Zenodo](https://doi.org/10.5281/zenodo.23485733) |
+| How does the choice of baseline affect an encoder comparison? | [Encoder study](https://doi.org/10.20944/preprints202610.1992.v1) | [Zenodo](https://doi.org/10.5281/zenodo.23482311) |
 
-**Languages:** Rust · TypeScript · Python  
-**Tools and systems:** Linux · Docker · FastAPI · PostgreSQL · SQLite · GitHub Actions
-
-[Alchemarch engineering notes](https://github.com/Aswin-Ram-K/alchemarch-proofbook/blob/main/RECORD.md) document a private project through scoped case studies. The runnable examples use fictional data. I welcome technical walkthroughs for engineering teams and prospective funding partners.
+More public work includes [terminal agent coordination](https://github.com/Aswin-Ram-K/herder-agent-orchestration) and [multimodal preprocessing](https://github.com/Aswin-Ram-K/yt-extract). I welcome technical walkthroughs of the public examples.
