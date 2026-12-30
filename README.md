@@ -1,8 +1,10 @@
 # Aswin Ram Kalugasala Moorthy
 
-**AI systems engineer · Agent infrastructure, inference and evaluation**
+**AI systems engineer · Agent evaluation, search and reliability**
 
-I build systems that keep track of what an AI agent did, recover interrupted work and test whether a model change actually helped. I work primarily in Rust, TypeScript and Python.
+I design experiments around two questions. Can an agent recover safely after a failure? Does a faster model still make the right decision?
+
+My independent engineering work began in September 2026. I design the systems, choose the tools and plan the experiments. I use AI assistants extensively for research, implementation and coordination, including most of my Python and all of my Rust and TypeScript coding.
 
 Available **1 February 2027** for Chennai, Bengaluru and India-remote roles. Currently in Chicago and relocating to India in January.
 
@@ -19,7 +21,7 @@ The Alchemarch example uses fictional data. The private implementation stays pri
 
 ## Merged upstream changes
 
-| Failure mode | My change |
+| Failure mode | Merged contribution |
 |---|---|
 | A rate limit on one model could block other models. | [billion-context #5696](https://github.com/ranxianglei/billion-context/pull/5696) scopes the hold to the affected model while preserving account-wide limits. The PR records 60 focused tests and a live integration check that remained unverified. |
 | Browser crashes could disappear inside a passing test run. | [worldmonitor #8549](https://github.com/koala73/worldmonitor/pull/8549) counts crashes across the run. The PR documents 32 unit tests for the reporter. |
